@@ -1,0 +1,6 @@
+{
+  "name": "Calculator Vault",
+  "description": "A secure decoy calculator application featuring a hidden private vault for photos, videos, documents, private contacts, and an incognito browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
